@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calm Technology</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --dark-green: #0b3d2e;
+    --light-green: #66b28c;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #0b3d2e, #1b5e44, #66b28c, #3e8e6e);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: var(--dark-green);
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+header {
+    font-family: 'Montserrat', sans-serif;
+    background-color: rgba(11, 61, 46, 0.9);
+    color: var(--white);
+    padding: 50px 20px;
+    text-align: center;
+    font-size: 3.5em;
+    font-weight: bold;
+    text-shadow: 4px 4px 8px #000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: rgba(102, 178, 140, 0.9);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover { transform: scale(1.2); }
+
+section { padding: 60px 20px; text-align: center; }
+
+.card {
+    background-color: rgba(255,255,255,0.95);
+    padding: 30px;
+    margin: 25px auto;
+    border-radius: 25px;
+    max-width: 600px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-15px) rotate(-1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+h2 { color: var(--dark-green); margin-bottom: 25px; }
+
+footer {
+    background-color: rgba(11, 61, 46, 0.9);
+    color: var(--white);
+    text-align: center;
+    padding: 30px;
+    font-size: 1em;
+}
+
+.btn {
+    display: inline-block;
+    padding: 18px 35px;
+    margin-top: 25px;
+    background-color: var(--light-green);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover { background-color: #4a8c6e; transform: scale(1.1); }
+
+ul { list-style: none; padding: 0; margin-top: 20px; }
+
+ul li {
+    background-color: rgba(11,61,46,0.15);
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 12px;
+    max-width: 450px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+ul li:hover { background-color: rgba(11,61,46,0.25); transform: scale(1.05); }
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: var(--white);
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+}
+
+.close {
+    color: var(--dark-green);
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+Calm Technology: Harmonizing Your Digital Life and Bringing Peace to Every Interaction
+</header>
+
+<nav>
+    <a href="#benefits">Benefits</a>
+    <a href="#examples">Examples</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="benefits">
+    <h2>Benefits of Calm Technology</h2>
+    <div class="card">Reduces stress and increases focus.</div>
+    <div class="card">Improves sleep and overall well-being.</div>
+    <div class="card">Helps balance digital life and relaxation.</div>
+</section>
+
+<section id="examples">
+    <h2>Example Technologies</h2>
+    <div class="card">Alexa — Voice assistant to simplify tasks and reduce screen time.</div>
+    <div class="card">Smart Lamp — Adjustable lighting for relaxation and reduced eye strain.</div>
+    <div class="card">Health App / Smartwatch — Tracks sleep, heart rate, and daily activity to keep life calm and balanced.</div>
+</section>
+
+<section id="team">
+    <h2>Team Members</h2>
+    <ul>
+        <li>João Gabriel</li>
+        <li>Gustavo Reis</li>
+        <li>Lianna</li>
+        <li>Otto</li>
+        <li>Arthur Felix</li>
+        <li>Eduardo</li>
+        <li>Alice</li>
+        <li>Pedro Henrique</li>
+        <li>João Victor</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Send your questions or suggestions to: <strong>joaoborri101@gmail.com</strong></p>
+    <a href="mailto:joaoborri101@gmail.com" class="btn">Send Email</a>
+</section>
+
+<footer>© 2025 Calm Technology. All rights reserved.</footer>
+
+</body>
+</html>
